@@ -8,6 +8,12 @@ phantompeakqualtools estimates fragment length and reports strand cross-correlat
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+phantompeakqualtools 1.2.2 uses `run_spp.R` with R 4.2.2 and `spp` 1.14 for strand cross-correlation and peak reports from mapped single-end reads. The `-out` option appends rows, and `-clean` can delete the original mounted inputs.
+
+The remote input handler recognizes plain HTTP and calls `wget`. It treats HTTPS addresses as local paths.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
