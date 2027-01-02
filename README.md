@@ -8,7 +8,7 @@ phantompeakqualtools is developed by the [phantompeakqualtools project](https://
 
 **TAFFISH Tool** · `phantompeakqualtools` · `1.2.2-r1`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/phantompeakqualtools/1.2.2-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/phantompeakqualtools/1.2.2-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/phantompeakqualtools) and [GHCR](https://github.com/taffish/phantompeakqualtools/pkgs/container/phantompeakqualtools).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
